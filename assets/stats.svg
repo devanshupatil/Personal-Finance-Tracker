@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="88" role="img"
+     aria-label="FinTrack Stats">
+  <title>FinTrack Stats</title>
+
+  <!-- Card 1: 12 Features -->
+  <rect x="2" y="2" width="196" height="84" rx="8"
+        fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.0s" fill="freeze"/>
+  </rect>
+  <text x="100" y="42"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.0s" fill="freeze"/>
+    12
+  </text>
+  <text x="100" y="60"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="8" letter-spacing="2" fill="rgba(255,255,255,0.28)" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.0s" fill="freeze"/>
+    FEATURES
+  </text>
+
+  <!-- Card 2: 4 JS Modules -->
+  <rect x="202" y="2" width="196" height="84" rx="8"
+        fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+  </rect>
+  <text x="300" y="42"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+    4
+  </text>
+  <text x="300" y="60"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="8" letter-spacing="2" fill="rgba(255,255,255,0.28)" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+    JS MODULES
+  </text>
+
+  <!-- Card 3: 0 Dependencies -->
+  <rect x="402" y="2" width="196" height="84" rx="8"
+        fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/>
+  </rect>
+  <text x="500" y="42"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/>
+    0
+  </text>
+  <text x="500" y="60"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="8" letter-spacing="2" fill="rgba(255,255,255,0.28)" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/>
+    DEPENDENCIES
+  </text>
+
+  <!-- Card 4: ∞ Local Storage -->
+  <rect x="602" y="2" width="196" height="84" rx="8"
+        fill="rgba(255,255,255,0.025)" stroke="rgba(255,255,255,0.07)" stroke-width="1">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.45s" fill="freeze"/>
+  </rect>
+  <text x="700" y="42"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.45s" fill="freeze"/>
+    ∞
+  </text>
+  <text x="700" y="60"
+        font-family="-apple-system,'Segoe UI',Arial,sans-serif"
+        font-size="8" letter-spacing="2" fill="rgba(255,255,255,0.28)" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.45s" fill="freeze"/>
+    LOCAL STORAGE
+  </text>
+</svg>
