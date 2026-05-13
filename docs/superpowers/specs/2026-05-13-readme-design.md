@@ -47,7 +47,7 @@ Standard markdown table: Technology | Usage. 6 rows.
 Fenced code block with 3 setup options (Python, Node, VS Code Live Server). Brief note that ES modules require HTTP server.
 
 ### 6. Project Structure
-Fenced plain-text file tree of the repo.
+Fenced plain-text file tree — top 2 levels only (root files + `css/` and `js/` contents, `docs/` collapsed).
 
 ### 7. Evaluation Coverage
 Markdown table mapping criteria to implementation details (kept from original README — important for graders).
@@ -70,7 +70,7 @@ Background: #0d1117 (GitHub dark)
 Border: 1px solid #21262d, border-radius: 12px
 ```
 
-**Shimmer effect**: Linear gradient animating `x1` from `-100%` → `100%` via `<animateTransform>` on the gradient — or CSS `background-position` animation on a `<foreignObject>` text element.
+**Shimmer effect**: `<linearGradient>` with `<animate>` on `x1`/`x2` attributes, sweeping left-to-right continuously. No `<foreignObject>` — use SVG `<text>` with `fill="url(#shimmerGrad)"`.
 
 **Bar pulse**: Each bar `<rect>` uses `<animate attributeName="opacity">` with staggered `begin` values.
 
